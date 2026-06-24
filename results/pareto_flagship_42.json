@@ -1,0 +1,60 @@
+{
+  "points": [
+    {
+      "performance_weight": 1.0,
+      "cost_sensitivity": 0.0,
+      "accuracy": 66.07095709467214,
+      "total_cost": 126.13233646999977,
+      "avg_cost_per_query": 0.03374326818352054
+    },
+    {
+      "performance_weight": 0.9,
+      "cost_sensitivity": 0.1,
+      "accuracy": 65.96620710249402,
+      "total_cost": 106.76832852999962,
+      "avg_cost_per_query": 0.028562955733012204
+    },
+    {
+      "performance_weight": 0.8,
+      "cost_sensitivity": 0.2,
+      "accuracy": 65.34089669293033,
+      "total_cost": 98.10993707499965,
+      "avg_cost_per_query": 0.026246639131888617
+    },
+    {
+      "performance_weight": 0.7,
+      "cost_sensitivity": 0.3,
+      "accuracy": 64.85550104771083,
+      "total_cost": 92.89015814499946,
+      "avg_cost_per_query": 0.024850229573301085
+    },
+    {
+      "performance_weight": 0.6,
+      "cost_sensitivity": 0.4,
+      "accuracy": 64.13681467272274,
+      "total_cost": 73.3703869450001,
+      "avg_cost_per_query": 0.019628246908774773
+    },
+    {
+      "performance_weight": 0.5,
+      "cost_sensitivity": 0.5,
+      "accuracy": 62.59673403859579,
+      "total_cost": 61.364467284999996,
+      "avg_cost_per_query": 0.01641639039192081
+    },
+    {
+      "performance_weight": 0.3,
+      "cost_sensitivity": 0.7,
+      "accuracy": 60.56700009112954,
+      "total_cost": 13.810562029999966,
+      "avg_cost_per_query": 0.0036946393873729176
+    },
+    {
+      "performance_weight": 0.0,
+      "cost_sensitivity": 1.0,
+      "accuracy": 42.89038568741573,
+      "total_cost": 2.223965259999996,
+      "avg_cost_per_query": 0.0005949612787586934
+    }
+  ]
+}

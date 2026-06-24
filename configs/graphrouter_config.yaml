@@ -1,0 +1,78 @@
+graphrouter:
+  output:
+    router_data_csv: router_data.csv
+    llm_embedding_pkl: llm_description_embedding.pkl
+    llm_descriptions_json: LLM_Descriptions.json
+
+  llm_descriptions:
+    claude-sonnet-4:
+      feature: "Anthropic Claude Sonnet 4, a strong general-purpose flagship model with balanced reasoning, coding, and instruction following."
+      input_price: 3.00
+    deepseek-v3-0324:
+      feature: "DeepSeek-V3 (0324), a large open MoE chat model, cost-efficient with solid general and coding ability."
+      input_price: 0.25
+    deepseek-v3.1-terminus:
+      feature: "DeepSeek-V3.1 Terminus, an improved DeepSeek-V3 with stronger reasoning and tool use at low cost."
+      input_price: 0.27
+    deepseek-r1-0528:
+      feature: "DeepSeek-R1 (0528), a reasoning-focused model with strong math and logic via long chain-of-thought."
+      input_price: 0.50
+    gemini-2.5-flash:
+      feature: "Google Gemini 2.5 Flash, a fast low-cost multimodal model, weaker on hard reasoning."
+      input_price: 0.30
+    gemini-2.5-pro:
+      feature: "Google Gemini 2.5 Pro, a flagship multimodal model strong on knowledge and reasoning, higher cost."
+      input_price: 1.25
+    gpt-5-chat:
+      feature: "OpenAI GPT-5 Chat, a conversational variant tuned for dialogue, no tool calling on tau2."
+      input_price: 1.25
+    gpt-5:
+      feature: "OpenAI GPT-5 (medium), the strongest flagship model overall, leading on most knowledge and reasoning tasks."
+      input_price: 1.25
+    qwen3-235b-a22b-2507:
+      feature: "Qwen3-235B-A22B (2507), a large open MoE model, very cost-efficient with strong QA and math."
+      input_price: 0.09
+    qwen3-235b-a22b-thinking-2507:
+      feature: "Qwen3-235B-A22B Thinking (2507), the reasoning variant with explicit thinking, strong math and code."
+      input_price: 0.30
+    glm-4.6:
+      feature: "Zhipu GLM-4.6, a capable open flagship with balanced reasoning and tool use at moderate cost."
+      input_price: 0.60
+    kimi-k2-0905:
+      feature: "Moonshot Kimi-K2 (0905), a large open model with strong instruction following and long context."
+      input_price: 0.50
+    intern-s1:
+      feature: "Intern-S1, a science-oriented flagship model, very cost-efficient with strong STEM reasoning."
+      input_price: 0.18
+
+  task_descriptions:
+    aime:
+      description: "AIME competition mathematics problems requiring multi-step exact-answer reasoning."
+      metric: accuracy
+    livemathbench:
+      description: "LiveMathBench, recent competition-level mathematics problems."
+      metric: accuracy
+    gpqa:
+      description: "GPQA, graduate-level science multiple-choice questions in physics, chemistry, biology."
+      metric: accuracy
+    hle:
+      description: "Humanity's Last Exam, extremely hard expert-level questions across many domains, graded by an LLM judge."
+      metric: accuracy
+    livecodebench:
+      description: "LiveCodeBench, competitive programming problems evaluated by test-case pass rate."
+      metric: accuracy
+    mmlupro:
+      description: "MMLU-Pro, broad multi-domain knowledge multiple-choice questions."
+      metric: accuracy
+    swe-bench:
+      description: "SWE-Bench, real-world software engineering issue resolution evaluated by patch correctness."
+      metric: accuracy
+    simpleqa:
+      description: "SimpleQA, short-form factual questions graded by an LLM judge."
+      metric: accuracy
+    tau2:
+      description: "tau2-Bench, tool-use and function-calling agent tasks measured by task success rate."
+      metric: accuracy
+    arenahard:
+      description: "ArenaHard, hard open-ended instruction-following prompts judged pairwise by an LLM."
+      metric: accuracy

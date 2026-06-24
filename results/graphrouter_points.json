@@ -1,0 +1,5 @@
+{"points": [
+  {"scenario":"PF","dataset_avg":63.28,"total_cost":208.9},
+  {"scenario":"BL","dataset_avg":55.89,"total_cost":7.80},
+  {"scenario":"CF","dataset_avg":55.88,"total_cost":6.99}
+]}

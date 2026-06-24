@@ -1,0 +1,1 @@
+{"dataset_avg": 64.77, "total_cost": 120.97, "models": "gpt-5 vs gemini-2.5-flash", "note": "frozen gte-7B backbone, head-only, single operating point"}

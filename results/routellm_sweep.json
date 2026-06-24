@@ -1,0 +1,109 @@
+{
+  "points": [
+    {
+      "threshold": 0.0,
+      "dataset_avg": 65.11743706112712,
+      "total_cost": 124.81045624999992
+    },
+    {
+      "threshold": 0.05,
+      "dataset_avg": 65.11743706112712,
+      "total_cost": 124.81045624999992
+    },
+    {
+      "threshold": 0.1,
+      "dataset_avg": 65.11743706112712,
+      "total_cost": 124.81045624999992
+    },
+    {
+      "threshold": 0.15,
+      "dataset_avg": 65.11743706112712,
+      "total_cost": 124.81045624999992
+    },
+    {
+      "threshold": 0.2,
+      "dataset_avg": 65.11743706112712,
+      "total_cost": 124.81045624999992
+    },
+    {
+      "threshold": 0.25,
+      "dataset_avg": 65.11743706112712,
+      "total_cost": 124.81045624999992
+    },
+    {
+      "threshold": 0.3,
+      "dataset_avg": 65.11743706112712,
+      "total_cost": 124.81045624999992
+    },
+    {
+      "threshold": 0.35,
+      "dataset_avg": 65.11743706112712,
+      "total_cost": 124.81045624999992
+    },
+    {
+      "threshold": 0.4,
+      "dataset_avg": 65.11743706112712,
+      "total_cost": 124.81045624999992
+    },
+    {
+      "threshold": 0.45,
+      "dataset_avg": 65.11743706112712,
+      "total_cost": 124.81045624999992
+    },
+    {
+      "threshold": 0.5,
+      "dataset_avg": 65.13956095493242,
+      "total_cost": 124.75958494999993
+    },
+    {
+      "threshold": 0.55,
+      "dataset_avg": 45.73792316412613,
+      "total_cost": 32.974239060000016
+    },
+    {
+      "threshold": 0.6,
+      "dataset_avg": 45.73792316412613,
+      "total_cost": 32.974239060000016
+    },
+    {
+      "threshold": 0.65,
+      "dataset_avg": 45.73792316412613,
+      "total_cost": 32.974239060000016
+    },
+    {
+      "threshold": 0.7,
+      "dataset_avg": 45.73792316412613,
+      "total_cost": 32.974239060000016
+    },
+    {
+      "threshold": 0.75,
+      "dataset_avg": 45.73792316412613,
+      "total_cost": 32.974239060000016
+    },
+    {
+      "threshold": 0.8,
+      "dataset_avg": 45.73792316412613,
+      "total_cost": 32.974239060000016
+    },
+    {
+      "threshold": 0.85,
+      "dataset_avg": 45.73792316412613,
+      "total_cost": 32.974239060000016
+    },
+    {
+      "threshold": 0.9,
+      "dataset_avg": 45.73792316412613,
+      "total_cost": 32.974239060000016
+    },
+    {
+      "threshold": 0.95,
+      "dataset_avg": 45.73792316412613,
+      "total_cost": 32.974239060000016
+    },
+    {
+      "threshold": 1.0,
+      "dataset_avg": 45.73792316412613,
+      "total_cost": 32.974239060000016
+    }
+  ]
+}

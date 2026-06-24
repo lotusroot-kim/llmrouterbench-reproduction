@@ -1,0 +1,1 @@
+{"dataset_avg": 45.59, "total_cost": 0.42, "note": "cascade, gte-7B scorer freeze, max-samples 2000 + max-steps 60 (reduced training for time); accuracy underestimated vs paper, cost very low"}
